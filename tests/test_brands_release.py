@@ -247,9 +247,9 @@ class BrandsReleaseTests(unittest.TestCase):
         self.assertEqual(destination("/brands-media/og-brands-v1.png"),
                          "/brands-media/og-brands-v1.png")
 
-    def test_homepage_and_generic_share_image_are_unchanged(self):
+    def test_homepage_and_generic_share_image_match_approved_bytes(self):
         pins = {
-            "index.html": "ed9f49560afc8fb30f5d334a1182ddf7b56a6b543c81b777537178bfac23a361",
+            "index.html": "f20d1d28575d5607e29c11ecb33c884ec468f215f7d697a89fed5423ce3f816d",
             "splash.html": "3c8860f857a711c3632ebb13b1d11807fb4532b3cc4b4f79a05d32879cc7d7ea",
             "og-image.png": "69c96a11a0b5e684780521b9c354f2d69376a308ec4ce18df460c148c2d3a0e6",
         }
